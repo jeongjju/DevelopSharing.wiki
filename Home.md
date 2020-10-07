@@ -6,7 +6,7 @@
      * [git 튜토리얼](https://backlog.com/git-tutorial/kr/intro/intro2_1.html) : gitTortoise 기준으로 git에 대한 이해를 도와주는 사이트
      * [git branch 튜토리얼](https://learngitbranching.js.org/?locale=ko) : git branch 개념을 테스트 할수 있는 사이트
      * [js 정규표현식](https://developer.mozilla.org/ko/docs/Web/JavaScript/Guide/%EC%A0%95%EA%B7%9C%EC%8B%9D) : js로 정규표현식 만들기 (문자열 처리 replace 등할때 편함)
-     * [구름IDE](https://ide.goorm.io/?_ga=2.224167451.1688500146.1601969795-1250678676.1597284435) : 웹상에서 개발환경 구성 가능\
+     * [구름IDE](https://ide.goorm.io/?_ga=2.224167451.1688500146.1601969795-1250678676.1597284435) : 웹상에서 개발환경 구성 가능
      * [react component](https://github.com/brillout/awesome-react-components) : react에 관련된 대부분 component
      * [window98 style](https://jdan.github.io/98.css/#intro) : window 98 style로 만든 html,css
      * [HTML SPA 변천사](https://github.com/ungmo2/spa-example) : HTML의 4가지 SPA 방식을 소개
