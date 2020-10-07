@@ -9,8 +9,10 @@
      * [구름IDE](https://ide.goorm.io/?_ga=2.224167451.1688500146.1601969795-1250678676.1597284435) : 웹상에서 개발환경 구성 가능\
      * [react component](https://github.com/brillout/awesome-react-components) : react에 관련된 대부분 component
      * [window98 style](https://jdan.github.io/98.css/#intro) : window 98 style로 만든 html,css
+     * [HTML SPA 변천사](https://github.com/ungmo2/spa-example) : HTML의 4가지 SPA 방식을 소개
 
 - 문서 📄
      * [라이센스](http://www.bloter.net/archives/209318) : 대표적인 라이센스에 대한 설명 및 비교
      * [github emoji](https://gist.github.com/rxaviers/7360908) : github 작성 시 사용가능한 emoji 모음
+    
  
