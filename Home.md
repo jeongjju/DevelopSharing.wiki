@@ -13,7 +13,7 @@
      * [HTML SPA 변천사](https://github.com/ungmo2/spa-example) : HTML의 4가지 SPA 방식을 소개
      * [Matrix Admin](https://www.matrixadmin.wrappixel.com/) : html로 작성된 Free Matrix Admin
      * [github pullRequest 하는법](https://wayhome25.github.io/git/2017/07/08/git-first-pull-request-story/) : github에 pull request 하는법 설명 블로그
-
+     * [pull Request 로컬 가져오기](https://blog.outsider.ne.kr/1204) : pull Request 로컬로 쉽게 가져오는 법
 - 문서 📄
      * [라이센스](http://www.bloter.net/archives/209318) : 대표적인 라이센스에 대한 설명 및 비교
      * [github emoji](https://gist.github.com/rxaviers/7360908) : github 작성 시 사용가능한 emoji 모음
