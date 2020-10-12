@@ -3,7 +3,6 @@
 - 개발 🖥️ 
 
      * [docker Hub](https://hub.docker.com/) : github 처럼 docker를 다운 받을 수 있는 사이트
-
      * [js 정규표현식](https://developer.mozilla.org/ko/docs/Web/JavaScript/Guide/%EC%A0%95%EA%B7%9C%EC%8B%9D) : js로 정규표현식 만들기 (문자열 처리 replace 등할때 편함)
      * [구름IDE](https://ide.goorm.io/?_ga=2.224167451.1688500146.1601969795-1250678676.1597284435) : 웹상에서 개발환경 구성 가능
      * [react component](https://github.com/brillout/awesome-react-components) : react에 관련된 대부분 component
