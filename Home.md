@@ -3,17 +3,21 @@
 - 개발 🖥️ 
 
      * [docker Hub](https://hub.docker.com/) : github 처럼 docker를 다운 받을 수 있는 사이트
-     * [git 튜토리얼](https://backlog.com/git-tutorial/kr/intro/intro2_1.html) : gitTortoise 기준으로 git에 대한 이해를 도와주는 사이트
-     * [git branch 튜토리얼](https://learngitbranching.js.org/?locale=ko) : git branch 개념을 테스트 할수 있는 사이트
+
      * [js 정규표현식](https://developer.mozilla.org/ko/docs/Web/JavaScript/Guide/%EC%A0%95%EA%B7%9C%EC%8B%9D) : js로 정규표현식 만들기 (문자열 처리 replace 등할때 편함)
      * [구름IDE](https://ide.goorm.io/?_ga=2.224167451.1688500146.1601969795-1250678676.1597284435) : 웹상에서 개발환경 구성 가능
      * [react component](https://github.com/brillout/awesome-react-components) : react에 관련된 대부분 component
      * [window98 style](https://jdan.github.io/98.css/#intro) : window 98 style로 만든 html,css
      * [xp style](https://botoxparty.github.io/XP.css/) : window xp style로 만든 html,css
      * [HTML SPA 변천사](https://github.com/ungmo2/spa-example) : HTML의 4가지 SPA 방식을 소개
-     * [Matrix Admin](https://www.matrixadmin.wrappixel.com/) : html로 작성된 Free Matrix Admin
+     * [Matrix Admin](https://www.matrixadmin.wrappixel.com/) : html로 작성된 Free Matrix Admin\
+
+- Git :octocat: 
+     * [git 튜토리얼](https://backlog.com/git-tutorial/kr/intro/intro2_1.html) : gitTortoise 기준으로 git에 대한 이해를 도와주는 사이트
+     * [git branch 튜토리얼](https://learngitbranching.js.org/?locale=ko) : git branch 개념을 테스트 할수 있는 사이트
      * [github pullRequest 하는법](https://wayhome25.github.io/git/2017/07/08/git-first-pull-request-story/) : github에 pull request 하는법 설명 블로그
      * [pull Request 로컬 가져오기](https://blog.outsider.ne.kr/1204) : pull Request 로컬로 쉽게 가져오는 법
+
 - 문서 📄
      * [라이센스](http://www.bloter.net/archives/209318) : 대표적인 라이센스에 대한 설명 및 비교
      * [github emoji](https://gist.github.com/rxaviers/7360908) : github 작성 시 사용가능한 emoji 모음
