@@ -10,13 +10,14 @@
      * [xp style](https://botoxparty.github.io/XP.css/) : window xp style로 만든 html,css
      * [HTML SPA 변천사](https://github.com/ungmo2/spa-example) : HTML의 4가지 SPA 방식을 소개
      * [Matrix Admin](https://www.matrixadmin.wrappixel.com/) : html로 작성된 Free Matrix Admin
-     * [visual studio 2010 git추가](https://igotit.tistory.com/entry/Visual-Studio-2010-Git-Source-Control-Provider-%ED%99%95%EC%9E%A5-%EC%84%A4%EC%B9%98)
 
 - Git :octocat: 
      * [git 튜토리얼](https://backlog.com/git-tutorial/kr/intro/intro2_1.html) : gitTortoise 기준으로 git에 대한 이해를 도와주는 사이트
      * [git branch 튜토리얼](https://learngitbranching.js.org/?locale=ko) : git branch 개념을 테스트 할수 있는 사이트
      * [github pullRequest 하는법](https://wayhome25.github.io/git/2017/07/08/git-first-pull-request-story/) : github에 pull request 하는법 설명 블로그
      * [pull Request 로컬 가져오기](https://blog.outsider.ne.kr/1204) : pull Request 로컬로 쉽게 가져오는 법
+     * [visual studio 2010 git 추가방법](https://igotit.tistory.com/entry/Visual-Studio-2010-Git-Source-Control-Provider-%ED%99%95%EC%9E%A5-%EC%84%A4%EC%B9%98)
+
 
 - 문서 📄
      * [라이센스](http://www.bloter.net/archives/209318) : 대표적인 라이센스에 대한 설명 및 비교
