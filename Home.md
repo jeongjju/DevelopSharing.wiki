@@ -18,7 +18,7 @@
      * [pull Request 로컬 가져오기](https://blog.outsider.ne.kr/1204) : pull Request 로컬로 쉽게 가져오는 법
      * [visual studio 2010 git 추가방법](https://igotit.tistory.com/entry/Visual-Studio-2010-Git-Source-Control-Provider-%ED%99%95%EC%9E%A5-%EC%84%A4%EC%B9%98)
      * [issue를 활용한 브런치생성](https://woovictory.github.io/2019/01/24/Etc-Git-Issue-Use/) : issue를 활용한 브런치 생성 및 절차
-
+     * [브랜치간 변경사항 합치기](https://mylko72.gitbooks.io/git/content/branch/merge.html)
 
 - 문서 📄
      * [라이센스](http://www.bloter.net/archives/209318) : 대표적인 라이센스에 대한 설명 및 비교
