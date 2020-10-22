@@ -12,6 +12,7 @@
      * [Matrix Admin](https://www.matrixadmin.wrappixel.com/) : html로 작성된 Free Matrix Admin
      * [React JEST로 테스트환경 구축 예제](https://velopert.com/3587) : 벨로퍼트가 작성한 react jest 예제
      * [CSV 파일 웹 그래프로 간단히 그리기](https://codelib.tistory.com/14)
+     * [react SSR 기초 실습](https://medium.com/@donggyu9410/%EA%B0%80%EC%9E%A5-%EC%89%AC%EC%9A%B4-%EB%B0%A9%EB%B2%95%EC%9C%BC%EB%A1%9C-%EB%A6%AC%EC%95%A1%ED%8A%B8%EC%97%90%EC%84%9C-%EC%84%9C%EB%B2%84%EC%82%AC%EC%9D%B4%EB%93%9C-%EB%A0%8C%EB%8D%94%EB%A7%81-%EC%9D%B4%ED%95%B4%ED%95%98%EA%B8%B0-966702610664)
 
 - Git :octocat: 
      * [git 튜토리얼](https://backlog.com/git-tutorial/kr/intro/intro2_1.html) : gitTortoise 기준으로 git에 대한 이해를 도와주는 사이트
